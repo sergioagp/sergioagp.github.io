@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sérgio Pereira · Hardware security and reconfigurable computing</title>
+<meta name="description" content="Sérgio Augusto Gomes Pereira, PhD (University of Minho). Publications on FPGA security and trusted execution environments. ORCID 0000-0002-4612-9884.">
+<link rel="canonical" href="https://sergioagp.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sérgio Pereira",
+  "alternateName": ["Sergio Pereira", "S. Pereira", "Sérgio Augusto Gomes Pereira"],
+  "url": "https://sergioagp.github.io/",
+  "image": "https://sergioagp.github.io/photo.jpg",
+  "identifier": "https://orcid.org/0000-0002-4612-9884",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Minho" },
+  "knowsAbout": ["Hardware security", "Trusted execution environments", "FPGA", "Reconfigurable computing", "Embedded systems"],
+  "sameAs": [
+    "https://orcid.org/0000-0002-4612-9884",
+    "https://scholar.google.com/citations?user=_NmtzycAAAAJ",
+    "https://github.com/sergioagp",
+    "https://www.linkedin.com/in/sergioagp"
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: dark; --fg: #e8e8e8; --dim: #9b9b9b; --line: #1f1f1f; --link: #8ab4f8; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #000; color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .page { max-width: 1060px; margin: 0 auto; padding: 0 28px; display: grid; grid-template-columns: 250px 1fr; gap: 64px; }
+  aside { position: sticky; top: 0; align-self: start; padding: 56px 0; }
+  aside img { display: block; width: 168px; height: 168px; border-radius: 50%; }
+  h1 { margin: 20px 0 6px; font-size: 1.75rem; line-height: 1.2; }
+  aside p { margin: 0; color: var(--dim); font-size: .94rem; }
+  aside ul { list-style: none; margin: 22px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); font-size: .95rem; }
+  aside li { margin-bottom: 4px; }
+  main { padding: 56px 0 80px; min-width: 0; }
+  .intro { margin: 0; font-size: 1.15rem; line-height: 1.65; }
+  .topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+  .topics li { border: 1px solid #2a2a2a; border-radius: 99px; padding: 2px 12px; font-size: .85rem; color: var(--dim); }
+  h2 { margin: 52px 0 4px; font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+  article { display: grid; grid-template-columns: 76px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  h2 + article { margin-top: 10px; }
+  time { color: var(--dim); font-size: .9rem; font-variant-numeric: tabular-nums; padding-top: 1px; }
+  h3 { margin: 0; font-size: 1.02rem; font-weight: 600; line-height: 1.45; }
+  article p { margin: 4px 0 0; font-size: .94rem; }
+  .meta { color: var(--dim); }
+  .meta b { color: var(--fg); font-weight: 500; }
+  .links { display: flex; gap: 8px; margin-top: 10px; }
+  .links a { border: 1px solid #2a2a2a; border-radius: 6px; padding: 1px 12px; font-size: .84rem; }
+  .links a:hover { border-color: var(--link); text-decoration: none; }
+  @media (max-width: 760px) {
+    .page { grid-template-columns: 1fr; gap: 0; padding: 0 20px; }
+    aside { position: static; padding: 36px 0 24px; }
+    aside img { width: 128px; height: 128px; }
+    aside ul { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+    main { padding: 0 0 56px; }
+    article { grid-template-columns: 1fr; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside>
+    <img src="photo.jpg" alt="Portrait of Sérgio Pereira" width="440" height="440">
+    <h1>Sérgio Pereira</h1>
+    <p>PhD in Electronics and Computer Engineering<br>University of Minho, Portugal</p>
+    <ul>
+      <li><a href="mailto:sergio.pereira@dei.uminho.pt">Email</a></li>
+      <li><a rel="me" href="https://scholar.google.com/citations?user=_NmtzycAAAAJ">Google Scholar</a></li>
+      <li><a rel="me" href="https://orcid.org/0000-0002-4612-9884">ORCID 0000-0002-4612-9884</a></li>
+      <li><a rel="me" href="https://github.com/sergioagp">GitHub</a></li>
+      <li><a rel="me" href="https://www.linkedin.com/in/sergioagp">LinkedIn</a></li>
+    </ul>
+  </aside>
+  <main>
+    <p class="intro">I work on hardware-enforced security for FPGAs and embedded processors, with a focus on trusted execution environments that can be built, updated and revoked in reconfigurable hardware.</p>
+    <ul class="topics"><li>Hardware security</li><li>Trusted execution environments</li><li>FPGA</li><li>Reconfigurable computing</li><li>Embedded systems</li></ul>
+    <section>
+      <h2>Publications</h2>
+      <article>
+        <time>2026</time>
+        <div>
+          <h3>Beneath the Fabric: A Survey on Threats and Opportunities in Reconfigurable Systems</h3>
+          <p class="meta"><b>S. Pereira</b>, T. Gomes, J. Cabral, S. Pinto · <em>Journal of Systems Architecture</em></p>
+          <p>How FPGAs introduce both new attack surfaces and new ways to enforce security.</p>
+          <p class="links"><a href="https://doi.org/10.1016/j.sysarc.2026.103779">DOI</a></p>
+        </div>
+      </article>
+      <article>
+        <time>2025</time>
+        <div>
+          <h3>TREE: Bridging the Gap between Reconfigurable Computing and Secure Execution</h3>
+          <p class="meta"><b>S. Pereira</b>, T. Gomes, J. Cabral, S. Pinto · <em>IACR TCHES (CHES 2025)</em></p>
+          <p>Uses dynamic partial reconfiguration to create, patch and revoke enclaves at runtime.</p>
+          <p class="links"><a href="https://doi.org/10.46586/tches.v2025.i3.115-138">DOI</a><a href="https://github.com/sergioagp/tree">Code</a></p>
+        </div>
+      </article>
+      <article>
+        <time>2025</time>
+        <div>
+          <h3>Rethinking Trusted Execution Environments in the Age of Reconfigurable Computing</h3>
+          <p class="meta"><b>S. Pereira</b>, D. Cerdeira, C. Rodrigues, S. Pinto · <em>IEEE Access</em></p>
+          <p class="links"><a href="https://doi.org/10.1109/ACCESS.2025.3635270">DOI</a></p>
+        </div>
+      </article>
+      <article>
+        <time>2021</time>
+        <div>
+          <h3>Towards a Trusted Execution Environment via Reconfigurable FPGA</h3>
+          <p class="meta"><b>S. Pereira</b>, D. Cerdeira, C. Rodrigues, S. Pinto · <em>arXiv preprint</em></p>
+          <p>Introduces TEEOD, trusted execution environments built on demand in programmable logic.</p>
+          <p class="links"><a href="https://arxiv.org/abs/2107.03781">arXiv</a></p>
+        </div>
+      </article>
+      <article>
+        <time>2018</time>
+        <div>
+          <h3>Towards a Secure Hardware-Software Co-Designed Framework for Reconfigurable Platforms</h3>
+          <p class="meta"><b>S. Pereira</b> · <em>XIV Jornadas sobre Sistemas Reconfiguráveis</em></p>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Theses</h2>
+      <article>
+        <time>2026</time>
+        <div>
+          <h3>Securing the Internet of Things through Patchable Hardware</h3>
+          <p class="meta">PhD thesis, University of Minho · Advisors: Sandro Pinto and Jorge Cabral</p>
+          <p class="links"><a href="https://hdl.handle.net/1822/99991">Full text</a></p>
+        </div>
+      </article>
+      <article>
+        <time>2018</time>
+        <div>
+          <h3>A TrustZone-assisted Secure Silicon on a Co-Design Framework</h3>
+          <p class="meta">MSc thesis, University of Minho</p>
+          <p class="links"><a href="https://hdl.handle.net/1822/61710">Full text</a><a href="https://github.com/sergioagp/TrustSecSiCode">Code</a></p>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Awards</h2>
+      <article>
+        <time>2021</time>
+        <div>
+          <h3>Winner, PhD category, AMD/Xilinx Open Hardware Design Competition</h3>
+          <p class="meta">For TEEOD, Trusted Execution Environments On-Demand</p>
+        </div>
+      </article>
+    </section>
+    <section>
+      <h2>Research and teaching</h2>
+      <article>
+        <time>2024–25</time>
+        <div>
+          <h3>R&amp;D Engineer</h3>
+          <p class="meta">Centro ALGORITMI / LASI, University of Minho</p>
+        </div>
+      </article>
+      <article>
+        <time>2023</time>
+        <div>
+          <h3>PhD exchange</h3>
+          <p class="meta">Asian Institute of Technology, Bangkok</p>
+        </div>
+      </article>
+      <article>
+        <time>2022</time>
+        <div>
+          <h3>Visiting researcher</h3>
+          <p class="meta">Technical University of Darmstadt</p>
+        </div>
+      </article>
+      <article>
+        <time>2021–22</time>
+        <div>
+          <h3>Invited Assistant Professor</h3>
+          <p class="meta">University of Minho · Embedded Systems, Real-Time Systems, Advanced Microprocessor Architectures</p>
+        </div>
+      </article>
+      <article>
+        <time>2015–19</time>
+        <div>
+          <h3>R&amp;D Engineer</h3>
+          <p class="meta">Centro ALGORITMI, University of Minho</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</div>
+</body>
+</html>
